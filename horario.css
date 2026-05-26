@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+margin: 0;
+padding: 0;
+box-sizing:border-box;
+
+}
+
+body{
+    font-family: 'Montserrat',sans-serif;
+    background-color: aliceblue;
+}
+.container{
+    width: 90%;
+    height: 70%;
+    border: 2px solid #000;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: row;
+}
+
+.horas{
+    border-right: 1px solid #000;
+    width: 20%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+} 
+
+.hora{
+    text-align: center;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    border-bottom: #000 1px dashed;
+}
+
+.hora:nth-child(6){
+    border-bottom: none;
+}
+
+.hora:nth-child(1){
+    border-top: 1px dashed #000;
+}
+
+.dias{
+    width: 80%;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+    border-right: 1px solid #000;
+}
+
+
+.dia{
+    border-right: 1px solid #000;
+    flex-grow:1;
+    
+}
+
+.dia:nth-child(5){
+    border-right: none;
+
+}
+
+.encabezado{
+    border-bottom: 1px dashed #000;
+    text-align: center;
+    padding-top: 20.5px;
+    padding-bottom: 20.5px;
+}
+
+.programacion{
+    position: relative;
+    letter-spacing: 1px;
+    top: 3px;
+    background-color: rgb(0, 174, 255);
+    left: 10px;
+    width: 90%;
+    height: 266px;
+    margin: 0 auto;
+    border: #000 1px solid;
+    box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+-webkit-box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+-moz-box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+
+
+}
+
+.basededatos{
+    position: relative;
+    top: 5px;
+    left: 10px;
+    background-color:  rgb(115, 255, 0);
+    width: 90%;
+    height: 266px;
+    margin: 0 auto;
+    border: #000 1px solid;
+    box-shadow: 12px 4px 34px 4px rgba(0,255,71,0.75);
+-webkit-box-shadow: 12px 4px 34px 4px rgba(0,255,71,0.75);
+-moz-box-shadow: 12px 4px 34px 4px rgba(0,255,71,0.75);
+
+}
+
+.HTML{
+    position: relative;
+    top: 5px;
+    background-color: rgb(0, 174, 255);
+    width:90%;
+    height: 266px;
+    left: 1px;
+    margin: 0 auto; 
+    border: #000 1px solid;
+     box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+-webkit-box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+-moz-box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+}
+
+.Python{
+    position: relative;
+    top: 5px;
+    background-color:rgb(0, 174, 255);
+    width: 90%;
+    height: 266px;
+    left: 1px;
+    margin: 0 auto;
+    border: #000 1px solid;
+     box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+-webkit-box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+-moz-box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+    
+}
+
+.Requisito_Funcionales{
+    position: relative;
+    top: 5px;
+    background-color: rgb(0, 174, 255);
+    width: 90%;
+    height: 266px;
+    left: 1px;
+    margin: 0 auto;
+    border: #000 1px solid;
+     box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+-webkit-box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+-moz-box-shadow: 12px 4px 34px 4px rgba(0,37,255,0.75);
+
+}
+
+.Comunicacion{
+    position: relative;
+    top: 268px;
+    left: 5x;
+    background-color:  rgb(115, 255, 0);
+    width: 90%;
+    height: 266px;
+    margin: 0 auto;
+    border: #000 1px solid;
+box-shadow: 12px 4px 34px 4px rgba(0,255,71,0.75);
+-webkit-box-shadow: 12px 4px 34px 4px rgba(0,255,71,0.75);
+-moz-box-shadow: 12px 4px 34px 4px rgba(0,255,71,0.75);
+}
+
+
+.icono{
+    width: 60px;
+    height: 60px;
+    border-radius: 90%;
+    margin: 5px;
+    display: block;
+    margin: auto;
+    
+}
+
+
+
+.texto_ingles{
+    margin-bottom: 10px;
+    
+}
+
+.imagen_2{
+    border-radius: 90%;
+    display:block;
+    margin: auto;
+
+}
+
+.texto_2{
+    letter-spacing: 3px;
+}
+
+.imagen3{
+    border-radius: 80%;
+     display:block;
+    margin: auto;
+
+}
+
+.imagen5{
+    border-radius: 80%;
+     display:block;
+    margin: auto;
+}
+
+.imagen4{
+    border-radius: 80%;
+     display:block;
+    margin: auto;
+}
+
+.Imagen6{
+    border-radius: 80%;
+     display:block;
+    margin: auto;
+}
